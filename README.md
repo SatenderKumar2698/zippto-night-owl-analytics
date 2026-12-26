@@ -6,8 +6,9 @@ India AI Open Round 2 - Zippto Night Owl analysis
 End-to-end profitability, data quality, and A/B experiment analysis for Zippto's midnight-to-4 AM delivery pilot (India AI Open Round 2 submission).
 
 ## Live Links
-- **Interactive Dashboard:** <YOUR-STREAMLIT-LINKhttps://zippto-night-owl-analytics-f8drqxf7we7tkjqjcdz79d.streamlit.app/>
-- **Report & CFO Memo:** <YOUR-GOOhttps://docs.google.com/document/d/1sjMQ_kHu-69hvYsBcMB0IALd5Y21JBJXK_37VopWe1M/edit?usp=sharingGLE-DOC-LINK>
+- **Interactive Dashboard:** [Open Streamlit Dashboard](https://zippto-night-owl-analytics-f8drqxf7we7tkjqjcdz79d.streamlit.app/)
+- **Report & CFO Memo:** [Open Google Doc Report](https://docs.google.com/document/d/1sjMQ_kHu-69hvYsBcMB0IALd5Y21JBJXK_37VopWe1M/edit?usp=sharing)
+
 
 ## Key Findings
 - **Blanket free night delivery is unprofitable:** Night CM/order is **-₹21.52** vs **+₹97.17** for day orders (including ₹2,300/store/night fixed cost). Hyderabad (**-₹69.61**) and Gurugram (**-₹50.65**) drive the largest losses.
